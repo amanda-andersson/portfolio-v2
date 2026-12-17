@@ -106,7 +106,15 @@ Store project data separately. Display descriptions, plain-text technology lists
 
 8. About
 
-A personal introduction covering Amanda's background, skills and interests as a frontend developer.
+Place “About me.” directly below Selected Work and link the About navigation item to `#about`. Match the Selected Work heading, page margins and compact 24–32px spacing. Use regular-weight Space Grotesk throughout.
+
+Between thin horizontal rules, place the small uppercase label “THE PERSON BEHIND THE CODE /” above the statement “A developer with an eye for the little details.” Keep the statement prominent and slightly smaller than the section heading. Prefer a line break after “eye” on desktop and allow natural wrapping on smaller screens.
+
+Use three equal columns separated by 1px vertical rules. At 44rem and below, stack the columns with horizontal rules instead. Finish with a bottom rule. Use `--accent` for all four labels and `--foreground` for body text and dividers across all five themes.
+
+- 01 / BACKGROUND — I'm Amanda, based in Sweden and currently studying to become a frontend developer at Medieinstitutet.
+- 02 / INTERESTS — I enjoy combining code and design to create playful, thoughtful and intuitive web experiences.
+- 03 / TOOLKIT — React, TypeScript, JavaScript, Next.js, HTML, CSS, SCSS, Git and Figma.
 
 9. Contact
 

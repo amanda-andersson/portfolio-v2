@@ -1,0 +1,72 @@
+.about {
+  --spacing: clamp(1.5rem, 2vw, 2rem);
+  border-bottom: 1px solid;
+
+  h2 {
+    margin: 0;
+    padding-block: var(--spacing);
+    font-size: clamp(2.5rem, 1.5rem + 2.4vw, 3.5rem);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+
+  &__intro {
+    padding-block: var(--spacing);
+    border-block: 1px solid;
+  }
+
+  &__label {
+    margin: 0 0 0.75rem;
+    color: var(--accent);
+    font-size: clamp(0.8125rem, 1vw, 0.9375rem);
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0.06em;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: color 400ms ease;
+    }
+  }
+
+  &__statement {
+    max-width: 24ch;
+    @media (width > 44rem) {
+      span {
+        display: block;
+      }
+    }
+    font-size: clamp(1.875rem, 1rem + 2.5vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+
+  &__columns {
+    display: grid;
+    font-size: clamp(1rem, 1.2vw, 1.125rem);
+    line-height: 1.5;
+
+    section {
+      padding-block: var(--spacing);
+    }
+
+    @media (width > 44rem) {
+      grid-template-columns: repeat(3, 1fr);
+
+      section:not(:last-child) {
+        padding-right: var(--spacing);
+      }
+
+      section + section {
+        border-left: 1px solid;
+        padding-left: var(--spacing);
+      }
+    }
+
+    @media (max-width: 44rem) {
+      section + section {
+        border-top: 1px solid;
+      }
+    }
+  }
+}
