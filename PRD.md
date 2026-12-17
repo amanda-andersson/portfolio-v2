@@ -116,9 +116,19 @@ Use three equal columns separated by 1px vertical rules. At 44rem and below, sta
 - 02 / INTERESTS — I enjoy combining code and design to create playful, thoughtful and intuitive web experiences.
 - 03 / TOOLKIT — React, TypeScript, JavaScript, Next.js, HTML, CSS, SCSS, Git and Figma.
 
-9. Contact
+9. Contact and footer
 
-Provide clear ways to get in touch and access relevant professional profiles.
+Place “Contact.” 24px below About and link the navigation item to `#contact`. Match the existing section headings, margins and compact spacing. Use regular-weight Space Grotesk and thin horizontal rules around the introduction.
+
+- Show “HAVE SOMETHING IN MIND? /” and a minimalist upper-right arrow in the theme accent colour.
+- Align “Let's talk.” (72–96px on desktop) and the arrow at opposite ends of one responsive row.
+- Below, show “Open to internship opportunities, creative collaborations and new connections.”
+
+Use three equal columns for [Email](mailto:hello.amandaandersson@gmail.com), [GitHub](https://github.com/amanda-andersson) and [LinkedIn](https://www.linkedin.com/in/amanda-andersson-b0780b404/), separated by 1px vertical rules. At 44rem and below, stack them with horizontal rules.
+
+“Let's talk.” and its arrow form one accessible link to `mailto:hello.amandaandersson@gmail.com`, the same destination as Email. On hover, move the arrow 4px up and 4px right over 180ms. Disable movement for reduced motion. Open GitHub and LinkedIn in new tabs with `rel="noopener noreferrer"`. Show visible keyboard focus on every link.
+
+Separate the footer with a single horizontal rule. Place “© 2026 Amanda Andersson” on the left and a native “Back to top ↑” link to `#top` on the right. Allow wrapping on narrow screens. Support all five themes, subtle hover styles and visible keyboard focus.
 
 10. Accessibility and responsiveness
 
