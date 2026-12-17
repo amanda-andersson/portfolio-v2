@@ -1,0 +1,90 @@
+.hero-portrait {
+  position: relative;
+  margin: 0;
+  width: min(45vw, 11rem);
+  aspect-ratio: 0.72;
+  transform-origin: bottom;
+  transform: translateX(-72%) rotate(-5deg) scale(1.16);
+  color: var(--accent);
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    filter: contrast(1.2) saturate(0.65) brightness(1.05);
+  }
+
+  &__shape {
+    position: absolute;
+    top: 10%;
+    left: -16%;
+    width: 132%;
+    fill: currentColor;
+  }
+
+  &__stars {
+    position: absolute;
+    top: 10%;
+    left: -24%;
+    width: 29%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 3;
+    stroke-linejoin: round;
+  }
+
+  figcaption {
+    position: absolute;
+    left: 113%;
+    top: 49%;
+    color: var(--foreground);
+    font: 400 clamp(1rem, 1.65vw, 1.7rem)/1 'Caveat', cursive;
+    white-space: nowrap;
+    transform: rotate(9deg);
+
+    svg {
+      display: block;
+      width: 2.25em;
+      margin-left: 0.4em;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &, figcaption {
+      transition: color 400ms ease;
+    }
+  }
+
+  @media (max-width: 60rem) {
+    transform: translate(-53%, 6%) rotate(-5deg) scale(1.16);
+
+    figcaption {
+      top: 105%;
+      left: 50%;
+      transform: translateX(-50%);
+
+      svg {
+        position: absolute;
+        bottom: 100%;
+        left: 93%;
+        width: 1.75em;
+        transform: rotate(50deg);
+      }
+    }
+  }
+
+  @media (max-width: 36rem) {
+    transform: translateX(-6%) rotate(-5deg) scale(1.16);
+
+    figcaption svg {
+      left: calc(50% + min(22.5vw, 5.5rem));
+    }
+  }
+}

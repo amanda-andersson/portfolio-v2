@@ -37,12 +37,12 @@
   &__statement {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     font-size: clamp(4.5rem, 7vw, 6rem);
     line-height: 1.05;
     letter-spacing: -0.025em;
 
-    svg {
+    .contact__arrow {
+      margin-left: auto;
       width: 0.8em;
       height: 0.8em;
       fill: none;
@@ -55,18 +55,37 @@
     }
 
     @media (prefers-reduced-motion: no-preference) {
-      svg {
+      .contact__arrow {
         transition: color 400ms ease, transform 180ms ease;
       }
 
-      &:hover svg {
+      &:hover .contact__arrow {
         transform: translate(4px, -4px);
+      }
+
+      &:hover .contact__smiley {
+        animation: smiley-wiggle 360ms ease-in-out;
       }
     }
 
     @media (max-width: 44rem) {
       font-size: clamp(2.75rem, 14vw, 4.5rem);
     }
+  }
+
+  &__smiley {
+    width: min(0.7em, 3.75rem);
+    margin-left: 0.16em;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 3;
+    stroke-linecap: round;
+    transform: rotate(-12deg);
+  }
+
+  @keyframes smiley-wiggle {
+    30% { transform: rotate(-4deg); }
+    65% { transform: rotate(-17deg); }
   }
 
   &__description {

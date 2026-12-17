@@ -62,6 +62,8 @@ A short introduction.
 
 An interactive theme selector.
 
+Place a slightly tilted portrait beneath the counter without increasing desktop hero height. Preserve the original JPEG and facial features. Use a transparent WebP cutout with CSS grayscale, retaining the cap, upper torso and T-shirt. Add an irregular accent shape, two hand-drawn accent stars and the Caveat caption “Oh, hi! That's me.” Adapt the collage to all five themes and stack it below the selector on mobile.
+
 No unnecessary decorative elements or generic marketing slogans.
 
 6. Theme selector
@@ -121,12 +123,13 @@ Use three equal columns separated by 1px vertical rules. At 44rem and below, sta
 Place “Contact.” 24px below About and link the navigation item to `#contact`. Match the existing section headings, margins and compact spacing. Use regular-weight Space Grotesk and thin horizontal rules around the introduction.
 
 - Show “HAVE SOMETHING IN MIND? /” and a minimalist upper-right arrow in the theme accent colour.
-- Align “Let's talk.” (72–96px on desktop) and the arrow at opposite ends of one responsive row.
+- Align “Let's talk” (72–96px on desktop) and the arrow at opposite ends of one responsive row.
+- Place a hand-drawn inline SVG smiley immediately after “Let's talk” inside the email link. Use the accent colour, a 12° counterclockwise tilt and a 50–60px desktop width that scales down on mobile. Mark it `aria-hidden="true"`. On link hover, wiggle once for 360ms unless reduced motion is enabled.
 - Below, show “Open to internship opportunities, creative collaborations and new connections.”
 
 Use three equal columns for [Email](mailto:hello.amandaandersson@gmail.com), [GitHub](https://github.com/amanda-andersson) and [LinkedIn](https://www.linkedin.com/in/amanda-andersson-b0780b404/), separated by 1px vertical rules. At 44rem and below, stack them with horizontal rules.
 
-“Let's talk.” and its arrow form one accessible link to `mailto:hello.amandaandersson@gmail.com`, the same destination as Email. On hover, move the arrow 4px up and 4px right over 180ms. Disable movement for reduced motion. Open GitHub and LinkedIn in new tabs with `rel="noopener noreferrer"`. Show visible keyboard focus on every link.
+“Let's talk” and its arrow form one accessible link to `mailto:hello.amandaandersson@gmail.com`, the same destination as Email. On hover, move the arrow 4px up and 4px right over 180ms. Disable movement for reduced motion. Open GitHub and LinkedIn in new tabs with `rel="noopener noreferrer"`. Show visible keyboard focus on every link.
 
 Separate the footer with a single horizontal rule. Place “© 2026 Amanda Andersson” on the left and a native “Back to top ↑” link to `#top` on the right. Allow wrapping on narrow screens. Support all five themes, subtle hover styles and visible keyboard focus.
 
