@@ -17,7 +17,11 @@
       content: '';
       width: 0.37em;
       height: 0.37em;
-      background: currentColor;
+      background: var(--accent);
+
+      @media (prefers-reduced-motion: no-preference) {
+        transition: background-color 400ms ease;
+      }
     }
   }
 }

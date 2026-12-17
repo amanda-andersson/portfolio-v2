@@ -1,4 +1,5 @@
 .hero {
+  position: relative;
   display: grid;
   grid-template-columns: 15% 1fr;
   margin-top: 5vh;
@@ -38,6 +39,14 @@
   }
 
   &__explore {
+    span {
+      color: var(--accent);
+
+      @media (prefers-reduced-motion: no-preference) {
+        transition: color 400ms ease;
+      }
+    }
+
     margin-top: min(6vw, 9vh);
   }
 }
@@ -70,5 +79,13 @@
       font-size: 12vw;
       margin-block: 1rem 2rem;
     }
+  }
+}
+
+@media (width > 36rem) {
+  .hero .theme-selector {
+    position: absolute;
+    top: 3%;
+    right: 5%;
   }
 }

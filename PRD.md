@@ -66,61 +66,25 @@ No unnecessary decorative elements or generic marketing slogans.
 
 6. Theme selector
 
-An interactive control inspired by a physical radio dial.
+The theme selector is a square mechanical flip counter with a thin border, slightly rounded corners and large Space Grotesk numerals at weight 400. A horizontal split crosses the centre of the numerals with small hinges at each end.
 
-Clicking the dial cycles through five colour themes.
+Keep the handwritten “Pick your vibe” label and curved arrow above the counter and “CLICK TO FLIP” below it. Place the selector at the upper right of the hero on desktop and below the content on mobile.
 
-The dial rotates when the theme changes.
+Clicking the button or pressing Enter or Space advances one theme. After 05, return to 01. Synchronise the 400ms split-flap animation with the colour transition. Ignore additional activations during the flip. With reduced motion enabled, switch immediately without animation or delay.
 
-Smooth colour transitions.
+Restore the saved theme from localStorage without flipping on page load. Keep keyboard focus visible and expose the current and next themes to screen readers.
 
-The selected theme persists using LocalStorage.
+| Number | Theme | Background | Foreground | Accent |
+| --- | --- | --- | --- | --- |
+| 01 | Original | #FFFFFF | #151515 | #C52539 |
+| 02 | Cherry | #F8BBD0 | #861C30 | #861C30 |
+| 03 | Electric | #DFE94C | #202020 | #202020 |
+| 04 | Burgundy | #701C30 | #F6DCC9 | #F6DCC9 |
+| 05 | Midnight | #252525 | #F5EFDF | #F5EFDF |
 
-A handwritten-style arrow and the label "Pick your vibe".
+Use `--accent` for the dot in the upper-right corner of the counter, the navigation squares and the arrow beside “Explore my work”. Use `--background` for the counter face and `--foreground` for the numerals, border, hinges, split, labels and handwritten arrow.
 
-Keyboard accessible.
-
-The final visual appearance of the dial, arrow and label is not yet decided.
-
-Proposed colour themes
-
-Theme
-
-Background
-
-Foreground
-
-Original
-
-#FFFFFF
-
-#151515
-
-Cherry
-
-#F5EFDF
-
-#701C30
-
-Blush
-
-#E9A9C3
-
-#701C30
-
-Butter
-
-#DFD99D
-
-#293F30
-
-Midnight
-
-#252525
-
-#F5EFDF
-
-The colour palette may be refined during development.
+Preserve saved themes by mapping Blush to Electric and Butter to Burgundy. Default to Original for missing or unrecognised values.
 
 7. Selected work
 
@@ -164,7 +128,7 @@ Project foundation.
 
 Navigation and hero section.
 
-Theme system and interactive dial.
+Theme system and mechanical flip counter.
 
 Selected work.
 

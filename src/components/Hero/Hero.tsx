@@ -1,3 +1,4 @@
+import ThemeSelector from '../ThemeSelector/ThemeSelector'
 import './Hero.scss'
 
 export default function Hero() {
@@ -10,6 +11,7 @@ export default function Hero() {
         <p>Based in Sweden.<br />Building for the web.</p>
         <p className="hero__explore">Explore my work <span aria-hidden="true">↓</span></p>
       </div>
+      <ThemeSelector />
     </section>
   )
 }

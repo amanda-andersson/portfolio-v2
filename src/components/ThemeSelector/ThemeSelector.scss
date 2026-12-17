@@ -1,0 +1,137 @@
+.theme-selector {
+  --size: clamp(6rem, 12vw, 11.25rem);
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 0.45em;
+  width: calc(var(--size) * 1.55);
+  font: 400 clamp(1.4rem, 2.4vw, 2.6rem)/1.1 'Caveat', cursive;
+
+  &__arrow {
+    stroke: currentColor;
+    fill: none;
+    position: absolute;
+    top: 1.3em;
+    right: 0;
+    width: 18%;
+    stroke-width: 2;
+    stroke-linecap: round;
+  }
+
+  button {
+    width: var(--size);
+    padding: 0;
+    border: 0;
+    color: inherit;
+    background: transparent;
+    font: 400 clamp(0.625rem, 0.8vw, 0.8125rem)/1.2 'Space Grotesk', sans-serif;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 4px;
+    }
+  }
+
+  @media (max-width: 36rem) {
+    justify-self: end;
+    margin-top: 1.5rem;
+  }
+}
+
+.counter {
+  display: block;
+  position: relative;
+  height: var(--size);
+  margin-bottom: 0.1em;
+  border: 1px solid;
+  border-radius: 6%;
+  overflow: hidden;
+  perspective: calc(var(--size) * 3);
+  background-color: var(--background);
+  font-size: calc(var(--size) * 0.62);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.06em;
+  text-indent: -0.06em;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 9%;
+    right: 9%;
+    width: 6.5%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background-color: var(--accent);
+  }
+
+  &__half,
+  &__flap {
+    position: absolute;
+    inset: 0 0 50%;
+    background-color: inherit;
+  }
+
+  &__half {
+    overflow: hidden;
+    line-height: calc(var(--size) - 2px);
+    backface-visibility: hidden;
+  }
+
+  &__bottom {
+    inset: 50% 0 0;
+    line-height: 0;
+  }
+
+  &__flap {
+    transform-origin: bottom;
+    transform-style: preserve-3d;
+    transform: rotateX(-180deg);
+
+    .counter__half {
+      inset: 0;
+    }
+
+    .counter__bottom {
+      transform: rotateX(180deg);
+    }
+  }
+
+  &__split {
+    position: absolute;
+    inset: 50% 5% auto;
+    height: 1px;
+    background: currentColor;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      top: -0.04em;
+      width: 0.045em;
+      height: 0.09em;
+      border-radius: 1px;
+      background: currentColor;
+    }
+
+    &::before { left: 0; }
+    &::after { right: 0; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &,
+    &::after {
+      transition: background-color 400ms ease;
+    }
+
+    &__flap {
+      animation: flip 400ms ease-in-out;
+    }
+  }
+}
+
+@keyframes flip {
+  from { transform: rotateX(0deg); }
+  to { transform: rotateX(-180deg); }
+}

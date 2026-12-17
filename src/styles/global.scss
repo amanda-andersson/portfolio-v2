@@ -1,6 +1,7 @@
 :root {
   --background: #fff;
   --foreground: #151515;
+  --accent: #c52539;
   font-family: 'Space Grotesk', system-ui, sans-serif;
   font-weight: 400;
   color: var(--foreground);
@@ -30,4 +31,34 @@ a {
 a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 0.15em;
+}
+
+:root[data-theme='Cherry'] {
+  --background: #f8bbd0;
+  --foreground: #861c30;
+}
+
+:root[data-theme='Electric'] {
+  --background: #dfe94c;
+  --foreground: #202020;
+}
+
+:root[data-theme='Burgundy'] {
+  --background: #701c30;
+  --foreground: #f6dcc9;
+}
+
+:root[data-theme='Midnight'] {
+  --background: #252525;
+  --foreground: #f5efdf;
+}
+
+:root[data-theme]:not([data-theme='Original']) {
+  --accent: var(--foreground);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    transition: background-color 400ms ease, color 400ms ease;
+  }
 }
