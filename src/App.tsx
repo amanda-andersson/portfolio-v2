@@ -1,5 +1,6 @@
 import Navigation from './components/Navigation/Navigation'
 import Hero from './components/Hero/Hero'
+import SelectedWork from './components/SelectedWork/SelectedWork'
 
 export default function App() {
   return (
@@ -9,6 +10,7 @@ export default function App() {
       </header>
       <main>
         <Hero />
+        <SelectedWork />
       </main>
     </>
   )

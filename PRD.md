@@ -88,17 +88,21 @@ Preserve saved themes by mapping Blush to Electric and Butter to Burgundy. Defau
 
 7. Selected work
 
-Showcase a curated selection of approximately three to four projects.
+Place “Selected work.” directly below the hero. Both “Work” and “Explore my work” link to `#work`.
 
-Initial projects:
+Use compact rows with vertically centred information (40%) and rectangular previews (60%). Keep the existing page margins, generous spacing, thin horizontal rules, accent-coloured project numbers and large regular-weight titles.
 
-Korka Upp
+| Number | Project | Desktop preview |
+| --- | --- | --- |
+| 01 | Korka Upp | Right |
+| 02 | Scare Me | Left |
+| 03 | Show Tracker | Right |
 
-Show Tracker
+On mobile, place every preview above its project information. Use 2:1 placeholders until screenshots are supplied. Keep corners square and omit shadows.
 
-Each project should include a preview image, project name, description, technologies and relevant links.
+Store project screenshots in `public/images/projects/` as WebP files. Preserve the full frame and original aspect ratio. Resize to a maximum width of 1600px without upscaling. Start at 85% quality and aim for less than 300 KB per image. Verify dimensions and visual quality before removing the source files.
 
-The final project layout is to be decided.
+Store project data separately. Display descriptions, plain-text technology lists, live website links and GitHub links only when supplied. Use the existing theme colours throughout.
 
 8. About
 

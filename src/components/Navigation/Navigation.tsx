@@ -5,7 +5,7 @@ export default function Navigation() {
     <nav aria-label="Main">
       <ul className="navigation">
         <li><a href="#home">Home</a></li>
-        <li>Work</li>
+        <li><a href="#work">Work</a></li>
         <li>About</li>
         <li>Contact</li>
       </ul>

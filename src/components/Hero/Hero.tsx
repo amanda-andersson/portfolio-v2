@@ -9,7 +9,7 @@ export default function Hero() {
         <p className="hero__greeting">Hey, nice to meet you.</p>
         <h1 id="role">Frontend<br />Developer.</h1>
         <p>Based in Sweden.<br />Building for the web.</p>
-        <p className="hero__explore">Explore my work <span aria-hidden="true">↓</span></p>
+        <p className="hero__explore"><a href="#work">Explore my work <span aria-hidden="true">↓</span></a></p>
       </div>
       <ThemeSelector />
     </section>
