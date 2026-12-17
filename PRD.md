@@ -26,7 +26,7 @@ Avoid unnecessary dependencies.
 
 Minimalist editorial design with Swiss-inspired typography.
 
-White background and black text as the default theme.
+Off-white background and black text as the default theme.
 
 Generous whitespace.
 
@@ -78,7 +78,7 @@ Restore the saved theme from localStorage without flipping on page load. Keep ke
 
 | Number | Theme | Background | Foreground | Accent |
 | --- | --- | --- | --- | --- |
-| 01 | Original | #FFFFFF | #151515 | #C52539 |
+| 01 | Original | #F7F5F0 | #151515 | #C52539 |
 | 02 | Cherry | #F8BBD0 | #861C30 | #861C30 |
 | 03 | Electric | #DFE94C | #202020 | #202020 |
 | 04 | Burgundy | #701C30 | #F6DCC9 | #F6DCC9 |
@@ -129,7 +129,7 @@ Place “Contact.” 24px below About and link the navigation item to `#contact`
 
 Use three equal columns for [Email](mailto:hello.amandaandersson@gmail.com), [GitHub](https://github.com/amanda-andersson) and [LinkedIn](https://www.linkedin.com/in/amanda-andersson-b0780b404/), separated by 1px vertical rules. At 44rem and below, stack them with horizontal rules.
 
-“Let's talk” and its arrow form one accessible link to `mailto:hello.amandaandersson@gmail.com`, the same destination as Email. On hover, move the arrow 4px up and 4px right over 180ms. Disable movement for reduced motion. Open GitHub and LinkedIn in new tabs with `rel="noopener noreferrer"`. Show visible keyboard focus on every link.
+“Let's talk” and its arrow form one accessible link to `mailto:hello.amandaandersson@gmail.com`, the same destination as Email. On hover, move the arrow 4px up and 4px right over 200ms. Disable movement for reduced motion. Open GitHub and LinkedIn in new tabs with `rel="noopener noreferrer"`. Show visible keyboard focus on every link.
 
 Separate the footer with a single horizontal rule. Place “© 2026 Amanda Andersson” on the left and a native “Back to top ↑” link to `#top` on the right. Allow wrapping on narrow screens. Support all five themes, subtle hover styles and visible keyboard focus.
 
@@ -146,6 +146,10 @@ Visible focus states.
 Accessible colour contrast.
 
 Respect prefers-reduced-motion.
+
+On hover-capable devices, use 200ms ease-out transitions for link and counter feedback. Use accent-coloured text and underlines, strengthening existing underlines for themes where accent and foreground match. Enlarge navigation squares by 20%, move the Explore arrow down 4px and tint the counter face with 6% accent. Keep project images and the portrait static.
+
+Provide equivalent link and counter feedback on visible keyboard focus with a clear outline. With reduced motion, keep colour, underline and tint feedback immediate and omit movement.
 
 11. Implementation phases
 

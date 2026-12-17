@@ -32,6 +32,8 @@
       max-width: 100%;
       max-height: 20rem;
       margin-inline: auto;
+      outline: 1px solid currentColor;
+      outline-offset: -1px;
     }
   }
 
@@ -62,10 +64,5 @@
     display: flex;
     flex-wrap: wrap;
     gap: 1.5rem;
-
-    a {
-      text-decoration: underline;
-      text-underline-offset: 0.2em;
-    }
   }
 }
