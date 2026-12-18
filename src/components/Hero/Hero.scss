@@ -41,7 +41,7 @@
   &__explore {
     span {
       display: inline-block;
-      color: var(--accent);
+      color: var(--text-accent, var(--accent));
 
       @media (prefers-reduced-motion: no-preference) {
         transition: color 400ms ease, transform 200ms ease-out;
@@ -122,5 +122,12 @@
   @media (max-width: 36rem) {
     row-gap: 2rem;
     padding-bottom: 2.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero__name {
+    --rise-distance: min(4vw, 20px);
+    animation: entrance-rise 550ms var(--entrance-ease) 80ms backwards;
   }
 }

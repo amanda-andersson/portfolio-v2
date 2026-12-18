@@ -5,7 +5,7 @@ import './SelectedWork.scss'
 export default function SelectedWork() {
   return (
     <section className="selected-work" id="work" aria-labelledby="work-title">
-      <h2 id="work-title">Selected work.</h2>
+      <h2 data-reveal="heading" id="work-title">Selected work.</h2>
       {projects.map((project, index) => (
         <Project key={project.id} project={project} number={index + 1} />
       ))}

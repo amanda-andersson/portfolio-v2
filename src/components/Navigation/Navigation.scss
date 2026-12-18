@@ -38,7 +38,7 @@
       position: absolute;
       inset: -1px 0 auto;
       height: 3px;
-      background: var(--accent);
+      background: var(--text-accent, var(--accent));
       transform: scaleX(0);
       transform-origin: left;
       pointer-events: none;

@@ -1,7 +1,27 @@
 .contact {
   --spacing: clamp(1.5rem, 2vw, 2rem);
 
+  --text-accent: var(--contact-accent, var(--accent));
+  position: relative;
   margin-top: 1.5rem;
+  color: var(--contact-foreground, var(--foreground));
+
+  // Paint behind the lower About wave without changing the section margins.
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: -2rem calc(-1 * var(--page-gutter)) 0;
+    background-color: var(--contact-background, var(--background));
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: color 400ms ease;
+
+    &::before {
+      transition: background-color 400ms ease;
+    }
+  }
 
   h2 {
     margin: 0;
@@ -21,7 +41,7 @@
 
   &__label,
   &__statement svg {
-    color: var(--accent);
+    color: var(--text-accent);
 
     @media (prefers-reduced-motion: no-preference) {
       transition: color 400ms ease;
@@ -129,5 +149,23 @@
     a[href^='mailto:'] {
       overflow-wrap: anywhere;
     }
+  }
+}
+
+.contact__intro {
+  --reveal-delay: 120ms;
+}
+
+.contact__details {
+  --reveal-distance: 24px;
+  --reveal-duration: 700ms;
+  --reveal-delay: 240ms;
+
+  li:nth-child(2) { --reveal-delay: 400ms; }
+  li:nth-child(3) { --reveal-delay: 560ms; }
+
+  a {
+    display: inline-block;
+    max-width: 100%;
   }
 }

@@ -6,8 +6,8 @@ const emailLink = `mailto:${email}`
 export default function Contact() {
   return (
     <section className="contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact.</h2>
-      <div className="contact__intro">
+      <h2 data-reveal="heading" id="contact-title">Contact.</h2>
+      <div className="contact__intro" data-reveal="group">
         <p className="contact__label">HAVE SOMETHING IN MIND? /</p>
         <a className="contact__statement" href={emailLink} aria-label="Let's talk, Email Amanda Andersson">
           Let's talk
@@ -25,13 +25,13 @@ export default function Contact() {
         </p>
       </div>
       <ul className="contact__details">
-        <li><a href={emailLink}>{email}</a></li>
-        <li>
+        <li data-reveal="group"><a href={emailLink}>{email}</a></li>
+        <li data-reveal="group">
           <a href="https://github.com/amanda-andersson" target="_blank" rel="noopener noreferrer">
             GitHub
           </a>
         </li>
-        <li>
+        <li data-reveal="group">
           <a
             href="https://www.linkedin.com/in/amanda-andersson-b0780b404/"
             target="_blank"

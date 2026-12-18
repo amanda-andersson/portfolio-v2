@@ -1,18 +1,11 @@
 import { useLayoutEffect, useState } from 'react'
 import './ThemeSelector.scss'
 
-const themes = ['Original', 'Cherry', 'Electric', 'Burgundy', 'Midnight']
+const themes = ['Burgundy', 'Original', 'Sage & Pink', 'Electric', 'Midnight']
 const storageKey = 'portfolio-theme'
 
 function getInitialPosition() {
-  try {
-    const savedTheme = localStorage.getItem(storageKey)
-    if (savedTheme === 'Blush') return themes.indexOf('Electric')
-    if (savedTheme === 'Butter') return themes.indexOf('Burgundy')
-    return Math.max(0, themes.indexOf(savedTheme ?? ''))
-  } catch {
-    return 0
-  }
+  return Math.max(0, themes.indexOf(document.documentElement.dataset.theme ?? ''))
 }
 
 export default function ThemeSelector() {

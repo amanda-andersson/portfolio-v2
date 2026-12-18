@@ -21,6 +21,7 @@
     top: 10%;
     left: -16%;
     width: 132%;
+    overflow: visible;
     fill: currentColor;
   }
 
@@ -87,4 +88,63 @@
       left: calc(50% + min(22.5vw, 5.5rem));
     }
   }
+}
+
+.hero-portrait__doodle {
+  fill: none;
+  stroke: var(--foreground);
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transform: translate(0, 68px);
+
+  @media (min-width: 100rem) {
+    transform: translate(0, 68px) scale(0.83);
+  }
+
+  @media (36rem < width <= 60rem) {
+    transform: translate(0, 68px) scale(1.15);
+  }
+
+  @media (max-width: 36rem) {
+    transform: translate(24px, 76px) scale(0.68);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: stroke 400ms ease;
+    animation: portrait-peek 550ms var(--entrance-ease) 700ms backwards;
+  }
+}
+
+.hero-portrait__ink {
+  stroke: var(--portrait-ink, var(--background));
+}
+
+.hero-portrait__wave,
+.hero-portrait__hand {
+  transform-origin: -29px 46px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-portrait__wave {
+    animation: portrait-wave 370ms ease-in-out 1250ms 3;
+  }
+
+  @media (hover: hover) {
+    .hero-portrait__doodle:hover .hero-portrait__hand {
+      animation: portrait-wave 370ms ease-in-out 2;
+    }
+  }
+}
+
+@keyframes portrait-peek {
+  from {
+    opacity: 0;
+    translate: 28px 8px;
+  }
+}
+
+@keyframes portrait-wave {
+  25% { transform: rotate(-14deg); }
+  75% { transform: rotate(12deg); }
 }

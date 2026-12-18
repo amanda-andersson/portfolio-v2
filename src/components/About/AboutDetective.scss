@@ -1,0 +1,91 @@
+.detective {
+  --reveal-animation: none;
+  position: absolute;
+  overflow: visible;
+  bottom: -0.5px;
+  right: 0;
+  height: var(--detective-height);
+  width: auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+
+  &__turn, &__body, &__leg {
+    transform-origin: 144px 64px;
+  }
+
+  &__turn {
+    transform: scaleX(-1);
+  }
+
+  &__arm, &__glass {
+    transform-origin: 144px 43px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .about__intro.is-revealed .detective {
+    --stride-time: 840ms;
+    --walk-time: calc(var(--strides) * var(--stride-time));
+    --turn-start: calc(var(--walk-time) + 1900ms);
+    --return-start: calc(var(--turn-start) + 340ms);
+
+    &__walk {
+      animation: detective-walk var(--walk-time) linear forwards,
+        detective-walk var(--walk-time) linear var(--return-start) reverse forwards;
+    }
+
+    &__turn {
+      animation: detective-turn 340ms ease-in-out var(--turn-start) backwards;
+    }
+
+    &__body {
+      animation: detective-inspect 1900ms ease-in-out var(--walk-time);
+    }
+
+    &__leg, &__arm, &__glass {
+      animation: var(--cycle) var(--stride-time) linear var(--strides),
+        var(--cycle) var(--stride-time) linear var(--return-start) var(--strides);
+    }
+
+    &__leg { --cycle: detective-step; }
+    &__leg--back { --cycle: detective-step-back; }
+    &__arm { --cycle: detective-swing; }
+    &__glass { --cycle: detective-carry; }
+  }
+}
+
+@keyframes detective-walk {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-36px * var(--strides))); }
+}
+
+@keyframes detective-turn {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(-1); }
+}
+
+@keyframes detective-inspect {
+  35%, 74% { transform: rotate(-63deg); }
+}
+
+// A planted foot travels 18 units relative to the hip over each half stride.
+@keyframes detective-step {
+  50% { transform: skewX(27.22deg); }
+  75% { transform: skewX(14.42deg) scaleY(0.78); }
+}
+
+@keyframes detective-step-back {
+  25% { transform: skewX(-14.42deg) scaleY(0.78); }
+  50% { transform: skewX(-27.22deg); }
+}
+
+@keyframes detective-swing {
+  50% { transform: rotate(42deg); }
+}
+
+@keyframes detective-carry {
+  50% { transform: rotate(-7deg); }
+}
