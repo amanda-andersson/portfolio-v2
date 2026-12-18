@@ -1,18 +1,7 @@
-export type ProjectData = {
-  id: string
-  title: string
-  category?: string
-  description?: string
-  technologies?: string[]
-  image?: string
-  imageAlt?: string
-  liveUrl?: string
-  githubUrl?: string
-}
-
-export const projects: ProjectData[] = [
+export const projects = [
   {
     id: 'korka-upp',
+    featured: true,
     title: 'Korka Upp',
     category: 'E-commerce website · Group project',
     description: 'An online wine shop developed as part of a collaborative school project. I was responsible for the order flow, including the shopping cart, checkout, Stripe integration and order confirmation.',
@@ -24,6 +13,7 @@ export const projects: ProjectData[] = [
   },
   {
     id: 'scare-me',
+    featured: true,
     title: 'Scare Me',
     category: 'Movie discovery app · Personal project',
     description: 'An interactive horror movie picker that helps users decide what to watch. Built around the TMDB API, with animated movie reveals and a custom interface inspired by 90s slasher movies and analog horror.',
@@ -35,6 +25,7 @@ export const projects: ProjectData[] = [
   },
   {
     id: 'show-tracker',
+    featured: false,
     title: 'Previously On...',
     category: 'TV show tracker · Individual school project',
     description: 'A personal TV show diary for tracking watchlists, viewing progress and ratings. Built with React and TypeScript, with end-to-end testing using Cypress to ensure reliable user flows.',
@@ -45,3 +36,5 @@ export const projects: ProjectData[] = [
     githubUrl: 'https://github.com/amanda-andersson/show-tracker',
   },
 ]
+
+export type Project = (typeof projects)[number]

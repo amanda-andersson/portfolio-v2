@@ -1,62 +1,46 @@
-import { useEffect } from 'react'
+import { useLayoutEffect, useState } from 'react'
 import About from './components/About/About'
 import Contact from './components/Contact/Contact'
 import Footer from './components/Footer/Footer'
-import Navigation from './components/Navigation/Navigation'
 import Hero from './components/Hero/Hero'
+import Navigation from './components/Navigation/Navigation'
 import SelectedWork from './components/SelectedWork/SelectedWork'
+import { applyTheme, initialTheme } from './data/themes'
+import WorkPage from './pages/WorkPage'
+
+const isWorkPage = window.location.pathname === '/work' || window.location.pathname === '/work/'
+const savedTheme = initialTheme()
+applyTheme(savedTheme)
 
 export default function App() {
-  useEffect(() => {
-    const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
-    if (motion.matches || !window.IntersectionObserver) return
+  const [current, setCurrent] = useState(savedTheme)
 
-    const observer = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        const { target, intersectionRatio, isIntersecting } = entry
-        const height = entry.boundingClientRect.height
-        const viewport = entry.rootBounds?.height ?? window.innerHeight
-        const threshold = height > viewport ? 0.15 : 0.5
-        const canReachThreshold = height * threshold <= viewport
+  function selectTheme(index: number) {
+    applyTheme(index)
+    setCurrent(index)
+  }
 
-        if (!isIntersecting || (canReachThreshold && intersectionRatio < threshold)) {
-          target.classList.add('reveal-pending')
-          continue
-        }
-
-        observer.unobserve(target)
-        target.classList.remove('reveal-pending')
-        if (!target.matches(':focus-within')) target.classList.add('is-revealed')
-      }
-    }, { threshold: [0, 0.15, 0.5] })
-
-    const targets = document.querySelectorAll('[data-reveal]')
-    targets.forEach(target => observer.observe(target))
-
-    function stopReveals() {
-      observer.disconnect()
-      targets.forEach(target => target.classList.remove('reveal-pending', 'is-revealed'))
-    }
-
-    motion.addEventListener('change', stopReveals, { once: true })
-    return () => {
-      motion.removeEventListener('change', stopReveals)
-      stopReveals()
-    }
+  useLayoutEffect(() => {
+    // On cross-page navigation the browser can resolve the hash before React mounts.
+    const target = document.getElementById(window.location.hash.slice(1))
+    target?.scrollIntoView({ behavior: 'instant' })
   }, [])
 
   return (
     <>
-      <header id="top">
-        <Navigation />
-      </header>
-      <main>
-        <Hero />
-        <SelectedWork />
-        <About />
-        <Contact />
-      </main>
-      <Footer />
+      <Navigation />
+      {isWorkPage ? <WorkPage /> : (
+        <>
+          <meta name="description" content="Meet Amanda Andersson, a frontend development student in Sweden. Explore her featured projects, toolkit and playful web interactions, or get in touch." />
+          <main>
+            <Hero current={current} onSelect={selectTheme} />
+            <SelectedWork />
+            <About />
+            <Contact />
+          </main>
+          <div className="cta pad"><Footer /></div>
+        </>
+      )}
     </>
   )
 }

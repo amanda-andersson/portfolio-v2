@@ -1,14 +1,21 @@
+import ProjectCard from '../ProjectCard/ProjectCard'
 import { projects } from '../../data/projects'
-import Project from '../Project/Project'
 import './SelectedWork.scss'
 
 export default function SelectedWork() {
   return (
-    <section className="selected-work" id="work" aria-labelledby="work-title">
-      <h2 data-reveal="heading" id="work-title">Selected work.</h2>
-      {projects.map((project, index) => (
-        <Project key={project.id} project={project} number={index + 1} />
-      ))}
-    </section>
+    <div className="rest">
+      <section className="pad work" id="work">
+        <div className="sec">
+          <h2 className="tag">SELECTED<br />WORK</h2>
+          <a className="pill ghost" href="/work">View all work →</a>
+        </div>
+        <div className="cards">
+          {projects.filter(project => project.featured).map(project => (
+            <ProjectCard key={project.id} project={project} />
+          ))}
+        </div>
+      </section>
+    </div>
   )
 }

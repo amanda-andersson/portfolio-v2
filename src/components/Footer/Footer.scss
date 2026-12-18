@@ -1,17 +1,11 @@
-.footer {
-  --text-accent: var(--footer-accent, var(--accent));
-  color: var(--footer-foreground, var(--foreground));
+footer {
   display: flex;
   justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.75rem 1rem;
-  border-top: 1px solid;
-  margin-inline: calc(-1 * var(--page-gutter));
-  padding: clamp(1.5rem, 2vw, 1.75rem) var(--page-gutter);
-  background-color: var(--footer-background);
-  font-size: clamp(0.875rem, 1.1vw, 1rem);
+  padding-block: 0 36px;
+  font-size: 13px;
+  opacity: 1;
+}
 
-  @media (prefers-reduced-motion: no-preference) {
-    transition: background-color 400ms ease, color 400ms ease;
-  }
+footer a {
+  border-bottom: 1.5px solid currentColor;
 }

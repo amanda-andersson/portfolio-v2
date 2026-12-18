@@ -1,0 +1,111 @@
+.dial {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--rim) - var(--Dm));
+  width: var(--Dm);
+  height: var(--Dm);
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.dial svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+#rot {
+  transform-origin: 550px 550px;
+  transform-box: view-box;
+}
+
+.hit {
+  cursor: pointer;
+  fill: transparent;
+}
+
+.hit:hover+.hl,.hit:focus-visible+.hl {
+  opacity: 1;
+}
+
+.hl {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 5;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s;
+}
+
+.hit:focus {
+  outline: none;
+}
+
+.pick {
+  position: absolute;
+  left: calc(50% - clamp(250px,20vw,300px));
+  bottom: calc(var(--rim) - 8px);
+  width: max-content;
+  z-index: 6;
+  pointer-events: none;
+  transition: opacity .5s;
+}
+
+.pick span {
+  display: block;
+  white-space: nowrap;
+  font: 700 clamp(2rem,2.8vw,2.8rem)/1 'Caveat','Segoe Script',cursive;
+  transform: rotate(-6deg);
+  transform-origin: 0 100%;
+  margin-left: 6px;
+}
+
+.pick svg {
+  display: block;
+  width: 70px;
+  height: 40px;
+  margin: 0 0 0 52px;
+  overflow: visible;
+  color: var(--ink);
+  transition: color .8s;
+}
+
+.sel {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 7;
+  pointer-events: none;
+  transition: opacity .25s;
+}
+
+.spin .sel {
+  opacity: 0;
+}
+
+#nums text {
+  transition: fill .5s;
+}
+
+#nums text.on {
+  fill: var(--disc);
+}
+
+@media (max-width: 820px) {
+  .pick {
+    left: 20px;
+    bottom: calc(var(--rim) + 14px);
+  }
+  .pick span {
+    font-size: 2.1rem;
+  }
+}
+
+@media (820px < width <= 965px) and (600px < height < 850px) {
+  .pick {
+    /* Reserve the intro and button height above the tilted label. */
+    --clearance: max(0px, var(--rim) + clamp(110px,19vh,190px) + 9vw + 237px - 100%);
+    bottom: calc(var(--rim) - 8px - var(--clearance));
+    left: calc(50% - 310px);
+  }
+}

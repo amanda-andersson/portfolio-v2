@@ -1,31 +1,13 @@
 <!doctype html>
-<html lang="en" data-theme="Burgundy">
+<html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script>
-      try {
-        const saved = localStorage.getItem('portfolio-theme')
-        const aliases = { Blush: 'Electric', Cherry: 'Sage & Pink', Cobalt: 'Sage & Pink', Lavender: 'Sage & Pink' }
-        const theme = aliases[saved] ?? saved
-        if (['Original', 'Sage & Pink', 'Electric', 'Midnight'].includes(theme)) {
-          document.documentElement.dataset.theme = theme
-        }
-      } catch {
-        // Keep Burgundy when storage is unavailable.
-      }
-    </script>
-    <style>
-      :root { --background: #701c30; background-color: var(--background); }
-      :root[data-theme="Original"] { --background: #f7f5f0; }
-      :root[data-theme="Sage & Pink"] { --background: #52685b; }
-      :root[data-theme="Electric"] { --background: #dfe94c; }
-      :root[data-theme="Midnight"] { --background: #252525; }
-    </style>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400&amp;family=Space+Grotesk:wght@400&amp;display=swap" />
-    <title>Amanda — Frontend Developer</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <title>Amanda — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Outfit:wght@500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   </head>
   <body>
     <div id="root"></div>
