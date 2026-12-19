@@ -35,6 +35,18 @@ export const projects = [
     liveUrl: 'https://show-tracker-wheat.vercel.app/',
     githubUrl: 'https://github.com/amanda-andersson/show-tracker',
   },
+  {
+    id: 'the-real-relics',
+    featured: false,
+    title: 'The Real Relics',
+    category: 'Browser game · Personal project',
+    description: 'A silly little browser game for people who love The Real Housewives. A retro claw machine filled with 54 collectibles inspired by iconic moments from the show. A personal project exploring AI-assisted development, creative direction and playful interactions.',
+    technologies: ['React', 'TypeScript', 'CSS', 'AI-assisted development'],
+    image: '/images/projects/the-real-relics.webp',
+    imageAlt: 'The Real Relics claw machine filled with Real Housewives collectibles',
+    liveUrl: 'https://the-real-relics.vercel.app/',
+    githubUrl: 'https://github.com/amanda-andersson/the-real-relics',
+  },
 ]
 
 export type Project = (typeof projects)[number]

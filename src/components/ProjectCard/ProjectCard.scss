@@ -40,6 +40,27 @@
   transform: scale(.985);
 }
 
+@media (any-hover: hover) {
+  .tile::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: black;
+    opacity: .15;
+    pointer-events: none;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .tile::after {
+      transition: opacity .4s;
+    }
+  }
+
+  .card:hover .tile::after {
+    opacity: 0;
+  }
+}
+
 .meta {
   display: flex;
   flex-wrap: wrap;

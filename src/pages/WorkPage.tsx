@@ -7,7 +7,7 @@ export default function WorkPage() {
   return (
     <div className="rest pad work-page" id="top">
       <title>All work — Amanda</title>
-      <meta name="description" content="Explore Amanda Andersson’s frontend projects, Korka Upp, Scare Me and Previously On... Visit the live demos and browse the source code on GitHub." />
+      <meta name="description" content="Explore Amanda Andersson’s frontend projects, Korka Upp, Scare Me, Previously On... and The Real Relics. Visit the live demos and browse the source code on GitHub." />
       <main>
         <div className="sec">
           <h1 className="tag">ALL<br />WORK</h1>
