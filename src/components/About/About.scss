@@ -32,7 +32,7 @@
   display: inline-block;
   max-width: 100%;
   font-style: normal;
-  box-shadow: inset 0 -.28em 0 var(--disc);
+  box-shadow: inset 0 -.28em 0 var(--text-highlight, var(--disc));
   transition: box-shadow .8s;
 }
 
@@ -67,7 +67,7 @@
 .tk li:after {
   content: "/";
   margin: 0 .55em;
-  color: var(--disc);
+  color: var(--separator, var(--disc));
   font-weight: 600;
   transition: color .8s;
 }

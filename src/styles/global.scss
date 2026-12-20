@@ -54,6 +54,38 @@
   transition: --g .8s,--ink .8s,--disc .8s,--plate .8s,--cbg .8s,--cink .8s,--cacc .8s;
 }
 
+:root[data-theme='Fine Print'] {
+  --dial-well: var(--cacc);
+  --dial-detail: var(--g);
+  --text-highlight: #e4d6ef;
+  --separator: var(--cacc);
+
+  .dial .sel, .dial .hl {
+    stroke: var(--cacc);
+  }
+
+  .topnav a, .tk li span, .pull {
+    --disc: var(--cacc);
+  }
+
+  .pill:is(:hover, :focus-visible),
+  .project-link:is(:hover, :focus-visible) .pill,
+  .links a:is(:hover, :focus-visible),
+  .pull:is(:hover, :focus-visible) {
+    background: var(--cacc);
+    color: var(--g);
+  }
+
+  :focus-visible {
+    outline-color: var(--cacc);
+  }
+
+  ::selection {
+    background: var(--cacc);
+    color: var(--g);
+  }
+}
+
 * {
   box-sizing: border-box;
   margin: 0;

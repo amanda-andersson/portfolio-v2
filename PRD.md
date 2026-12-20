@@ -34,9 +34,11 @@ Use the seven registered CSS colour properties and the original 800ms transition
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Cobalt Club | #1F3BFF | #FFF3DC | #FFD21F | #1328C4 | #FFD21F | #1F3BFF | #FF4A1C |
 | 02 | Tomato Soup | #FF4A1C | #FFF3DC | #14110F | #D63A10 | #14110F | #FFF3DC | #FF4A1C |
-| 03 | Acid Drop | #D9FF3A | #14110F | #FF3D81 | #BDE000 | #FF3D81 | #14110F | #D9FF3A |
+| 03 | Fine Print | #FAFAF8 | #151515 | #151515 | #EFEFEC | #151515 | #FAFAF8 | #884EB5 |
 | 04 | Mint Condition | #19D3A2 | #0B1020 | #2433FF | #10B78A | #2433FF | #FFF3DC | #19D3A2 |
 | 05 | Night Shift | #0C0C0D | #F2EEE3 | #FF4A1C | #1D1D20 | #FF4A1C | #0C0C0D | #F2EEE3 |
+
+Fine Print uses off-white dial numbers over violet wells, violet selection rings, interactive accents and toolkit separators, and a pale lavender About highlight.
 
 ## Selected Work and All Work
 

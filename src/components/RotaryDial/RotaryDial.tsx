@@ -70,10 +70,10 @@ export default function RotaryDial({ current, onStart, onSelect }: Props) {
             ))}</g>
           </mask>
         </defs>
-        <circle cx="550" cy="550" r="552" fill="var(--plate)" />
+        <circle cx="550" cy="550" r="552" fill="var(--dial-well, var(--plate))" />
         <g id="nums">{points.map(({ angle, cx, cy }, i) => (
           <text key={angle} x={cx} y={cy + 16} textAnchor="middle" fontFamily="Outfit,sans-serif"
-            fontWeight="600" fontSize="46" fill="var(--ink)" className={i === current ? 'on' : undefined}>
+            fontWeight="600" fontSize="46" fill="var(--dial-detail, var(--ink))" className={i === current ? 'on' : undefined}>
             {i + 1}
           </text>
         ))}</g>

@@ -31,7 +31,7 @@
 
 .hl {
   fill: none;
-  stroke: var(--ink);
+  stroke: var(--dial-detail, var(--ink));
   stroke-width: 5;
   opacity: 0;
   pointer-events: none;
@@ -73,7 +73,7 @@
 
 .sel {
   fill: none;
-  stroke: var(--ink);
+  stroke: var(--dial-detail, var(--ink));
   stroke-width: 7;
   pointer-events: none;
   transition: opacity .25s;
@@ -88,7 +88,7 @@
 }
 
 #nums text.on {
-  fill: var(--disc);
+  fill: var(--dial-detail, var(--disc));
 }
 
 @media (max-width: 820px) {
