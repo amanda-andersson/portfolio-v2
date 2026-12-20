@@ -47,6 +47,18 @@ export const projects = [
     liveUrl: 'https://the-real-relics.vercel.app/',
     githubUrl: 'https://github.com/amanda-andersson/the-real-relics',
   },
+  {
+    id: 'saldo',
+    featured: false,
+    title: 'Saldo',
+    category: 'Budget application · Personal project',
+    description: 'A Swedish budgeting app with an interactive visualization of income and expenses. Originally built as one of my first school projects, later redesigned with a focus on visual identity, usability and responsive design.',
+    technologies: [],
+    image: '/images/projects/saldo.webp',
+    imageAlt: 'Saldo budget overview showing income and expenses in Swedish',
+    liveUrl: 'https://medieinstitutet.github.io/fed25d-js-inl-2-budget-app-amanda-andersson/',
+    githubUrl: 'https://github.com/Medieinstitutet/fed25d-js-inl-2-budget-app-amanda-andersson',
+  },
 ]
 
 export type Project = (typeof projects)[number]
